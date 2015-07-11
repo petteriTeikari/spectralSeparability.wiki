@@ -2,7 +2,7 @@
 
 Small program <code>"<a href="https://github.com/petteriTeikari/twoPhotonVessels/blob/master/2PFM_spectralAnalysis/analyzeSpectralCharacteristics_FV1000MPE.m">analyzeSpectralCharacteristics_FV1000MPE.m</a>"</code> plotting spectral transmission of Olympus FV1000MPE 2-photon microscopy system, and typical fluorophores used in experiments.
 
-With these spectral templates we can analyze spectral separability index _X<sub>ijk</sub>_ defined by Oheim et al. (2010) [1], {discussed also in Oheim et al. (2014) [2]}
+With these spectral templates we can analyze spectral separability index _X<sub>ijk</sub>_ defined by Oheim et al. (2010), {discussed also in Oheim et al. (2014)}
 
 ![spectral separability index](https://dl.dropboxusercontent.com/u/6757026/githubFigures/oheim2014_spectralSeparabilityIndex.png)
 
