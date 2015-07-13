@@ -17,6 +17,16 @@ And then we could optimize our filters according to the fluorophores, or fluorop
 
 ![Xijk Example](https://dl.dropboxusercontent.com/u/6757026/githubFigures/spectralSeparabilityExample.png)
 
+Additionally we can add information about the typical absorbers (blood and water) to guide or choice of excitation wavelength
+
+![NIR Window (Doane and Burda, 2012)](https://dl.dropboxusercontent.com/u/6757026/githubFigures/NIR-Window1.png)
+<i>The spectral response of oxygenated hemoglobin, deoxygenated hemoglobin, and water as a function of wavelength. The red highlighted area indicates the biological optical window where adsorption due to the
+body is at a minimum. Figure from Doane and Burda (2012)</i>
+
+![NIR Window (Horton et al., 2013)](https://dl.dropboxusercontent.com/u/6757026/githubFigures/NIR-Window2.png)
+<i>Wavelength-dependent attenuation length in brain tissue and measured laser characteristics. a, Attenuation spectrum of a tissue model based on Mie scattering and water absorption, showing the absorption length of water (la, blue dashed line), the scattering length of mouse brain cortex (ls, red dashed-dotted line), and the combined effective attenuation length (le, green solid line). The red stars indicate the attenuation lengths reported for mouse cortex in vivo from previous work [Kobat et al., 2009]. Figure from Horton et al. (2013)</i>
+
+
 ## Spectral unmixing
 
 Might be tricky with limited amount of channels, thus the option would to optimize the used fluorescent probes.
@@ -27,6 +37,12 @@ Dichroic mirror cutoff frequency optimization process (Dao et al. 2014)
 ## References
 
 Dao L, Lucotte B, Glancy B, Chang L-C, Hsu L-Y, Balaban R s. 2014. Use of independent component analysis to improve signal-to-noise ratio in multi-probe fluorescence microscopy. Journal of Microscopy 256:133–144. http://dx.doi.org/10.1111/jmi.12167.
+
+Doane TL, Burda C. 2012. The unique role of nanoparticles in nanomedicine: imaging, drug delivery and therapy. Chem. Soc. Rev. 41:2885–2911. http://dx.doi.org/10.1039/C2CS15260F.
+
+Horton NG, Wang K, Kobat D, Clark CG, Wise FW, Schaffer CB, Xu C. 2013. In vivo three-photon microscopy of subcortical structures within an intact mouse brain. Nature Photonics 7:205–209. http://dx.doi.org/10.1038/nphoton.2012.336.
+
+Kobat D, Durst ME, Nishimura N, Wong AW, Schaffer CB, Xu C. 2009. Deep tissue multiphoton microscopy using longer wavelength excitation. Opt. Express 17:13354–13364. http://dx.doi.org/10.1364/OE.17.013354.
 
 Oheim M. 2010. Instrumentation for Live-Cell Imaging and Main Formats - Springer. In: Papkovsky, DB, editor. Humana Press. Methods in Molecular Biology 591. http://dx.doi.org/10.1007/978-1-60761-404-3_1.
 
