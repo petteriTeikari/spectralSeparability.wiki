@@ -17,6 +17,8 @@ And then we could optimize our filters according to the fluorophores, or fluorop
 
 ![Xijk Example](https://dl.dropboxusercontent.com/u/6757026/githubFigures/spectralSeparabilityExample.png)
 
+## Tissue attenuation
+
 Additionally we can add information about the typical absorbers (blood and water) to guide or choice of excitation wavelength
 
 ![NIR Window (Doane and Burda, 2012)](https://dl.dropboxusercontent.com/u/6757026/githubFigures/NIR-Window1.png)
