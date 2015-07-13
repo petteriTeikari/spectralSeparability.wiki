@@ -56,6 +56,8 @@ Kobat D, Durst ME, Nishimura N, Wong AW, Schaffer CB, Xu C. 2009. Deep tissue mu
 
 Lim YT, Kim S, Nakayama A, Stott NE, Bawendi MG, Frangioni JV. 2003. Selection of quantum dot wavelengths for biomedical assays and imaging. Mol Imaging 2:50–64. http://dx.doi.org/10.1162/153535003765276282, http://www.ncbi.nlm.nih.gov/pubmed/12926237.
 
+Mütze J, Iyer V, Macklin JJ, Colonell J, Karsh B, Petrášek Z, Schwille P, Looger LL, Lavis LD, Harris TD. 2012. Excitation Spectra and Brightness Optimization of Two-Photon Excited Probes. Biophys J 102:934–944. http://dx.doi.org/10.1016/j.bpj.2011.12.056.
+
 Oheim M. 2010. Instrumentation for Live-Cell Imaging and Main Formats - Springer. In: Papkovsky, DB, editor. Humana Press. Methods in Molecular Biology 591. http://dx.doi.org/10.1007/978-1-60761-404-3_1.
 
 Oheim M, van ’t Hoff M, Feltz A, Zamaleeva A, Mallet J-M, Collot M. 2014. New red-fluorescent calcium indicators for optogenetics, photoactivation and multi-color imaging. Biochimica et Biophysica Acta (BBA) - Molecular Cell Research 1843. Calcium Signaling in Health and Disease:2284–2306. http://dx.doi.org/10.1016/j.bbamcr.2014.03.010.
