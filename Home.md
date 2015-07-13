@@ -24,7 +24,7 @@ Additionally we can add information about the typical absorbers (blood and water
 body is at a minimum. Figure from Doane and Burda (2012)</i>
 
 ![NIR Window (Horton et al., 2013)](https://dl.dropboxusercontent.com/u/6757026/githubFigures/NIR-Window2.png)
-<i>Wavelength-dependent attenuation length in brain tissue and measured laser characteristics. a, Attenuation spectrum of a tissue model based on Mie scattering and water absorption, showing the absorption length of water (la, blue dashed line), the scattering length of mouse brain cortex (ls, red dashed-dotted line), and the combined effective attenuation length (le, green solid line). The red stars indicate the attenuation lengths reported for mouse cortex in vivo from previous work [Kobat et al., 2009]. Figure from Horton et al. (2013)</i>
+<i>Wavelength-dependent attenuation length in brain tissue and measured laser characteristics. <b>a</b>, Attenuation spectrum of a tissue model based on Mie scattering and water absorption, showing the absorption length of water (la, blue dashed line), the scattering length of mouse brain cortex (ls, red dashed-dotted line), and the combined effective attenuation length (le, green solid line). The red stars indicate the attenuation lengths reported for mouse cortex in vivo from previous work [Kobat et al., 2009]. The figure hows that the optimum wavelength window (for three-photon microscopy) in terms of tissue penetration is near <b>1,700</b> nm when both tissue scattering and absorption are considered. Figure from Horton et al. (2013)</i>
 
 
 ## Spectral unmixing
