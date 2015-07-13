@@ -6,27 +6,12 @@ With these spectral templates we can analyze spectral separability index _X<sub>
 
 ![spectral separability index](https://dl.dropboxusercontent.com/u/6757026/githubFigures/oheim2014_spectralSeparabilityIndex.png)
 
-The following shows a simplified light path of the Olympus FV1000MPE system (taken from <a href="http://www.med.und.edu/imaging/olympus_fv1000_mpe_basic_user_guide.pdf">here</a>
+The following shows the simplified light path of the Olympus FV1000MPE system (taken from <a href="http://www.med.und.edu/imaging/olympus_fv1000_mpe_basic_user_guide.pdf">here</a>)
 
 ![Lightpath 1]
-(https://dl.dropboxusercontent.com/u/6757026/githubFigures/olympusFV1000MPE_opticalSetup2.png)
-
-Check desired emission channel boxes to activate
-* RXD1: Violet
-  (420-460nm)
-* RXD2: Green
-  (495-540nm)
-* RXD3: Long Pass
-  (380-560nm)
-* RXD4: Red
-  (575-630nm)
+(https://dl.dropboxusercontent.com/u/6757026/githubFigures/olympusFV1000MPE_opticalSetup3.png.png)
 
 Alternative representation found also from <a href="https://pixel.univ-rennes1.fr/pdf/Light%20Pathway.pdf">here</a>
-
-![Lightpath 2]
-(https://dl.dropboxusercontent.com/u/6757026/githubFigures/olympusFV1000MPE_opticalSetup.png)
-
-
 
 ## Spectral unmixing
 
