@@ -13,6 +13,10 @@ The following shows the simplified light path of the Olympus FV1000MPE system (t
 
 Alternative representation found also from <a href="https://pixel.univ-rennes1.fr/pdf/Light%20Pathway.pdf">here</a>
 
+And then we could optimize our filters according to the fluorophores, or fluorophores based on our filters:
+
+![Xijk Example](https://dl.dropboxusercontent.com/u/6757026/githubFigures/spectralSeparabilityExample.png)
+
 ## Spectral unmixing
 
 Might be tricky with limited amount of channels, thus the option would to optimize the used fluorescent probes.
