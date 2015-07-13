@@ -28,6 +28,8 @@ body is at a minimum. Figure from Doane and Burda (2012)</i>
 ![NIR Window (Horton et al., 2013)](https://dl.dropboxusercontent.com/u/6757026/githubFigures/NIR-Window2.png)
 <i>Wavelength-dependent attenuation length in brain tissue and measured laser characteristics. <b>a</b>, Attenuation spectrum of a tissue model based on Mie scattering and water absorption, showing the absorption length of water (la, blue dashed line), the scattering length of mouse brain cortex (ls, red dashed-dotted line), and the combined effective attenuation length (le, green solid line). The red stars indicate the attenuation lengths reported for mouse cortex in vivo from previous work [Kobat et al., 2009]. The figure hows that the optimum wavelength window (for three-photon microscopy) in terms of tissue penetration is near <b>1,700</b> nm when both tissue scattering and absorption are considered. Figure from Horton et al. (2013)</i>
 
+![Predicted photon transmission properties of biological tissue as a function of scatter](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Lim2003_photonTransportModel.png)
+<i>Predicted photon transmission properties of biological tissue as a function of scatter, H2O-to-Hb ratio, and thickness. (A) The illumination/detection geometry used for predicting the performance of Quantum Dots (QDs) for reflectance fluorescence imaging. (B) Using the model geometry shown in A, the relative number of transmitted photons as a function of wavelength was simulated on tissues of high H<sub>2</sub>O-to-Hb ratio (left panels) or high Hb-to-H<sub>2</sub>O ratio (right panels), at tissue thicknesses of 0.25 cm (thick solid line) or 1 cm (dashed line). Simulated tissues exhibited either wavelength-independent scatter (upper panels) or wavelength-dependent scatter (lower panels). The analysis identified four possible transmission bands (black bars below ordinate) as described in the text. The arrow above each transmission band identifies the peak QD emission wavelength used for subsequent analysis. Figure from Lim et al. (2003)</i>
 
 ## Spectral unmixing
 
@@ -45,6 +47,8 @@ Doane TL, Burda C. 2012. The unique role of nanoparticles in nanomedicine: imagi
 Horton NG, Wang K, Kobat D, Clark CG, Wise FW, Schaffer CB, Xu C. 2013. In vivo three-photon microscopy of subcortical structures within an intact mouse brain. Nature Photonics 7:205–209. http://dx.doi.org/10.1038/nphoton.2012.336.
 
 Kobat D, Durst ME, Nishimura N, Wong AW, Schaffer CB, Xu C. 2009. Deep tissue multiphoton microscopy using longer wavelength excitation. Opt. Express 17:13354–13364. http://dx.doi.org/10.1364/OE.17.013354.
+
+Lim YT, Kim S, Nakayama A, Stott NE, Bawendi MG, Frangioni JV. 2003. Selection of quantum dot wavelengths for biomedical assays and imaging. Mol Imaging 2:50–64. http://dx.doi.org/10.1162/153535003765276282, http://www.ncbi.nlm.nih.gov/pubmed/12926237.
 
 Oheim M. 2010. Instrumentation for Live-Cell Imaging and Main Formats - Springer. In: Papkovsky, DB, editor. Humana Press. Methods in Molecular Biology 591. http://dx.doi.org/10.1007/978-1-60761-404-3_1.
 
