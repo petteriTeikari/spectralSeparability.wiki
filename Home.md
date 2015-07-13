@@ -17,6 +17,12 @@ And then we could optimize our filters according to the fluorophores, or fluorop
 
 ![Xijk Example](https://dl.dropboxusercontent.com/u/6757026/githubFigures/spectralSeparabilityExample.png)
 
+The 2-photon excitation spectra are not published as well as the single-photon ones, but they can be added for example from new published papers (e.g. Mütze et al. 2012) and graphically extracting from Olympus:
+
+![Two-photon fluorescence excitation spectra for a number of common fluorophores](http://www.olympusmicro.com/primer/techniques/fluorescence/multiphoton/images/multifigure7.jpg)
+![2PM Fluorophores](https://dl.dropboxusercontent.com/u/6757026/githubFigures/2PM_fluorophores.png)
+<i>Figures from: http://www.olympusmicro.com/primer/techniques/fluorescence/multiphoton/multiphotonintro.html</i>
+
 ## Tissue attenuation
 
 Additionally we can add information about the typical absorbers (blood and water) to guide or choice of excitation wavelength
