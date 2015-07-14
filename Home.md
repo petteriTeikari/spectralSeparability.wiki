@@ -56,6 +56,16 @@ The addition of the SDM560 barrier filter does not do that much in the end in pr
 
 <i>Note, the computations are conceptual now as the absolute emission powers are not considered with the absolute excitation sensitivity.
 
+The separability for our fluorophores can be significantly improved by changing the second dichroic mirror (570 nm) to a higher edge wavelength (<a href="https://www.chroma.com/products/parts/t635lpxr">630 nm from Chroma</a>, the intersection of Alexa Fluor 633 and SR-101 is at 626 nm)
+
+![4x4 Matrix, new dichroic](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_ImageMatrix_630nmDichroic.png)
+
+as shown with the spectra as well
+
+![Xijk, full spectra](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlot_630nmDichroic.png)
+
+
+
 ## Spectral unmixing
 
 Might be tricky with limited amount of channels, thus the option would to optimize the used fluorescent probes.
