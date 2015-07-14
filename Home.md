@@ -23,7 +23,7 @@ The 2-photon excitation spectra are not published as well as the single-photon o
 
 ![Two-photon fluorescence excitation spectra for a number of common fluorophores](http://www.olympusmicro.com/primer/techniques/fluorescence/multiphoton/images/multifigure7.jpg)
 ![2PM Fluorophores](https://dl.dropboxusercontent.com/u/6757026/githubFigures/2PM_fluorophores.png)
-<i>Figures from: http://www.olympusmicro.com/primer/techniques/fluorescence/multiphoton/multiphotonintro.html</i>
+<br><i>Figures from: http://www.olympusmicro.com/primer/techniques/fluorescence/multiphoton/multiphotonintro.html</i>
 
 ## Tissue attenuation
 
