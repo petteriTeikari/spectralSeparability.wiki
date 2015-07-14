@@ -1,5 +1,7 @@
 # Spectral Separability Analysis
 
+## Background
+
 Small program <code>"<a href="https://github.com/petteriTeikari/twoPhotonVessels/blob/master/2PFM_spectralAnalysis/analyzeSpectralCharacteristics_FV1000MPE.m">analyzeSpectralCharacteristics_FV1000MPE.m</a>"</code> plotting spectral transmission of Olympus FV1000MPE 2-photon microscopy system, and typical fluorophores used in experiments.
 
 With these spectral templates we can analyze spectral separability index _X<sub>ijk</sub>_ defined by Oheim et al. (2010), {discussed also in Oheim et al. (2014)}
@@ -36,6 +38,17 @@ body is at a minimum. Figure from Doane and Burda (2012)</i>
 
 ![Predicted photon transmission properties of biological tissue as a function of scatter](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Lim2003_photonTransportModel.png)
 <i>Predicted photon transmission properties of biological tissue as a function of scatter, H2O-to-Hb ratio, and thickness. (A) The illumination/detection geometry used for predicting the performance of Quantum Dots (QDs) for reflectance fluorescence imaging. (B) Using the model geometry shown in A, the relative number of transmitted photons as a function of wavelength was simulated on tissues of high H<sub>2</sub>O-to-Hb ratio (left panels) or high Hb-to-H<sub>2</sub>O ratio (right panels), at tissue thicknesses of 0.25 cm (thick solid line) or 1 cm (dashed line). Simulated tissues exhibited either wavelength-independent scatter (upper panels) or wavelength-dependent scatter (lower panels). The analysis identified four possible transmission bands (black bars below ordinate) as described in the text. The arrow above each transmission band identifies the peak QD emission wavelength used for subsequent analysis. Figure from Lim et al. (2003)</i>
+
+## Results
+
+With four different fluorophores and four different channels we can get the following 4 x 4 matrix (fluorophore emission x channel sensitivity), with each channel normalized to one (note, the sum could be one as well):
+
+![Xijk Spectral Plot](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlotInit.png)
+<i>We can for example notice that the OGB-1 is strong both on RXD2 and RXD3 with our current filter configuration. OGB-1 has also so broad emission spectrum that it leaks even to RXD4 channel without an additional dichromic mirror.</i>
+
+And the same as colormapped matrix:
+
+![Xijk Matrix](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_ImageMatrixInit.png)
 
 ## Spectral unmixing
 
