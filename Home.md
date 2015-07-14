@@ -41,14 +41,20 @@ body is at a minimum. Figure from Doane and Burda (2012)</i>
 
 ## Results
 
-With four different fluorophores and four different channels we can get the following 4 x 4 matrix (fluorophore emission x channel sensitivity), with each channel normalized to one (note, the sum could be one as well):
+With four different fluorophores and four different channels we can get the following 4 x 4 matrix with a colormap
+
+![Xijk Matrix](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_ImageMatrixInit.png)
+
+It is probably more intuitive to see the spectra involved in the computation (fluorophore emission x channel sensitivity), with each channel normalized to one (note, the sum could be one as well):
 
 ![Xijk Spectral Plot](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlotInit.png)
 <i>We can for example notice that the OGB-1 is strong both on RXD2 and RXD3 with our current filter configuration. OGB-1 has also so broad emission spectrum that it leaks even to RXD4 channel without an additional dichromic mirror (which in practice is SDM560 passing wavelengths below 560 nm to RXD1 and RXD2)</i>
 
-And the same as colormapped matrix:
+The addition of the SDM560 barrier filter does not do that much in the end in practice for the separability
 
-![Xijk Matrix](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_ImageMatrixInit.png)
+![Xijk Spectra with SDM560 barrier filter](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlot_withSDM560.png)
+
+<i>Note, the computations are conceptual now as the absolute emission powers are not considered with the absolute excitation sensitivity.
 
 ## Spectral unmixing
 
