@@ -44,7 +44,7 @@ body is at a minimum. Figure from Doane and Burda (2012)</i>
 With four different fluorophores and four different channels we can get the following 4 x 4 matrix (fluorophore emission x channel sensitivity), with each channel normalized to one (note, the sum could be one as well):
 
 ![Xijk Spectral Plot](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlotInit.png)
-<i>We can for example notice that the OGB-1 is strong both on RXD2 and RXD3 with our current filter configuration. OGB-1 has also so broad emission spectrum that it leaks even to RXD4 channel without an additional dichromic mirror.</i>
+<i>We can for example notice that the OGB-1 is strong both on RXD2 and RXD3 with our current filter configuration. OGB-1 has also so broad emission spectrum that it leaks even to RXD4 channel without an additional dichromic mirror (which in practice is SDM560 passing wavelengths below 560 nm to RXD1 and RXD2)</i>
 
 And the same as colormapped matrix:
 
