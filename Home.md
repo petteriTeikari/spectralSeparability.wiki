@@ -15,6 +15,10 @@ The following shows the simplified light path of the Olympus FV1000MPE system (t
 
 Alternative representation found also from <a href="https://pixel.univ-rennes1.fr/pdf/Light%20Pathway.pdf">here</a>
 
+This can be further simplified to 4 channels, and their respected emission filters, 2 dichroic mirrors (1st separates RXD1 and RXD2), and one barrier filter (separates RXD1&RXD2 from RXD3&RXD4)
+
+![Simplified Schematic](https://dl.dropboxusercontent.com/u/6757026/githubFigures/simplified_2PM_schematic.png)
+
 And then we could optimize our filters according to the fluorophores, or fluorophores based on our filters:
 
 ![Xijk Example](https://dl.dropboxusercontent.com/u/6757026/githubFigures/spectralSeparabilityExample.png)
@@ -67,6 +71,12 @@ as shown with the spectra as well
 
 
 ## Spectral unmixing
+
+For some background see for example:
+
+* Zeiss, Education in Microscopy and Digital Imaging, http://zeiss-campus.magnet.fsu.edu/articles/spectralimaging/introduction.html
+* Olympus, Spectral Bleed-Through Artifacts in Confocal Microscopy, http://www.olympusconfocal.com/theory/bleedthrough.html
+* Olympus, Fluorophores for Confocal Microscopy, http://www.olympusconfocal.com/theory/fluorophoresintro.html
 
 Might be tricky with limited amount of channels, thus the option would to optimize the used fluorescent probes.
 
