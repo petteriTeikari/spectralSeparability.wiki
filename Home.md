@@ -64,11 +64,6 @@ The separability for our fluorophores can be significantly improved by changing 
 
 ![4x4 Matrix, new dichroic](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_ImageMatrix_630nmDichroic.png)
 
-as shown with the spectra as well
-
-![Xijk, full spectra](https://dl.dropboxusercontent.com/u/6757026/githubFigures/Xijk_SpectralPlot_630nmDichroic.png)
-
-
 
 ## Spectral unmixing
 
