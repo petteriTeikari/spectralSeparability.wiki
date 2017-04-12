@@ -11,7 +11,7 @@ With these spectral templates we can analyze spectral separability index _X<sub>
 The following shows the simplified light path of the Olympus FV1000MPE system (taken from <a href="http://www.med.und.edu/imaging/olympus_fv1000_mpe_basic_user_guide.pdf">here</a>)
 
 ![Lightpath 1]
-(https://dl.dropboxusercontent.com/u/6757026/githubFigures/olympusFV1000MPE_opticalSetup3.png.png)
+(https://www.dropbox.com/s/p8zkin8b2qzddnf/olympusFV1000MPE_opticalSetup3.png.png?dl=0)
 
 Alternative representation found also from <a href="https://pixel.univ-rennes1.fr/pdf/Light%20Pathway.pdf">here</a>
 
